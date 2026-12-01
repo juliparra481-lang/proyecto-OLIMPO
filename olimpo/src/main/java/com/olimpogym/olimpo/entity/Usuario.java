@@ -12,8 +12,15 @@ public class Usuario {
     @Column(name = "id_usuario")
     private Integer idUsuario;
 
+    // unique = true: no pueden existir dos usuarios con el mismo nombre
+    @Column(name = "usuario", nullable = false, unique = true, length = 50)
     private String usuario;
+
+    @Column(name = "contrasena", nullable = false)
     private String contrasena;
+
+    // ADMINISTRADOR, ENTRENADOR o CLIENTE
+    @Column(name = "rol", nullable = false, length = 20)
     private String rol;
 
     public Usuario() {

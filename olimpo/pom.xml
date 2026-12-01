@@ -43,6 +43,12 @@
 			<artifactId>spring-boot-starter-webmvc</artifactId>
 		</dependency>
 
+		<!-- BCrypt: solo la parte de Spring Security que cifra contrasenas -->
+		<dependency>
+			<groupId>org.springframework.security</groupId>
+			<artifactId>spring-security-crypto</artifactId>
+		</dependency>
+
 		<!-- Swagger: documentacion automatica de la API -->
 		<dependency>
 			<groupId>org.springdoc</groupId>
