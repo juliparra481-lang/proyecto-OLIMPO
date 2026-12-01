@@ -31,3 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Configuracion con la contrasena de MySQL (NO subir a GitHub) ###
+src/main/resources/application.properties
